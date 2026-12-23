@@ -1,6 +1,7 @@
 #include <stdio.h>
-#include <cabeceras.h>
+#include "cabeceras.h"
 
+//info
 void LeeSuperBloque(EXT_SIMPLE_SUPERBLOCK *datos)
 {
     printf("Bloque %u Bytes\n", datos->s_block_size);
@@ -11,6 +12,7 @@ void LeeSuperBloque(EXT_SIMPLE_SUPERBLOCK *datos)
     printf("Primer bloque de datos = %u\n", datos->s_first_data_block);
 }
 
+//bytemaps
 void Printbytemaps(EXT_BYTE_MAPS *datos_bytemaps)
 {
     int i;
