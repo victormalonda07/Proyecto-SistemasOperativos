@@ -1,3 +1,6 @@
+#include <stdio.h>
+#include <string.h>
+
 int ComprobarComando(char *strcomando, char *orden, char *argumento1, char *argumento2)
 {
     const char *nombres[] = {"info", "bytemaps", "dir", "rename",
